@@ -73,7 +73,7 @@ const Timer: React.FC<TimerProps> = ({
 
   // Main timer logic - ONLY runs during technical phase
   useEffect(() => {
-    let interval: number | null = null;
+    let interval: NodeJS.Timeout | null = null;
     let lastReduxUpdate = 0;
     const REDUX_UPDATE_INTERVAL = 5000; // Update Redux every 5 seconds instead of every second
 
